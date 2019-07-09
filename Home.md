@@ -1,5 +1,9 @@
-U8g2 is a monochrome graphics library for embedded devices.
+The ButtonKing library is the improved version of the OneButton that use to add more events to a single pushbutton. It shows how to use an digital input pin with a single pushbutton attached for detecting some of the typical button press events. This enables you to reuse the same button for multiple functions and lowers the hardware invests.
 
-*Supported Display Controller: SSD1305, SSD1306, SSD1309, SSD1316, SSD1322, SSD1325, SSD1327, SSD1329, SSD1606, SSD1607, SH1106, SH1107, SH1108, SH1122, T6963, RA8835, LC7981, PCD8544, PCF8812, HX1230, UC1601, UC1604, UC1608, UC1610, UC1611, UC1701, ST7511, ST7565, ST7567, ST7588, ST75256, ST75320, NT7534, IST3020, ST7920, LD7032, KS0108, SED1520, SBN1661, IL3820, MAX7219 (see here for a full list)
-*The Arduino library U8g2 can be installed from the library manager of the Arduino IDE.
+* Gallery
+* How to install ButtonKing
+* Introduction to ButtonKing
+* [ButtonKing Reference Manual](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual)
+* Supported Arduino Boards
+* FAQ
 
