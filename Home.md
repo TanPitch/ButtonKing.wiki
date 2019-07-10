@@ -3,6 +3,7 @@ The ButtonKing library is the improved version of the OneButton that use to add 
 * Gallery
 * [How to install ButtonKing](https://github.com/TanPitch/ButtonKing/wiki/How-to-install-ButtonKing)
 * [Introduction to ButtonKing](https://github.com/TanPitch/ButtonKing/wiki/Introduction-to-ButtonKing)
+* [ButtonKing feature comparing chart](https://github.com/TanPitch/ButtonKing/wiki/Compare-Chart)
 * [ButtonKing Reference Manual](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual)
 * [Supported Boards](https://github.com/TanPitch/ButtonKing/wiki/SupportBoard)
 * FAQ
