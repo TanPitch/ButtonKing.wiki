@@ -12,6 +12,10 @@
   * [setDoubleClick](#setDoubleClick)
   * [setShortClickStart](#setShortClickStart)
   * [setLongClickStart](#setLongClickStart)
+  * [setLongClickStop](#setLongClickStop)
+  * [setShortDoubleStart](#setShortDoubleStart)
+  * [setLongDoubleStart](#setLongDoubleStart)
+  * [setLongDoubleStop](#setLongDoubleStop)
 
 # hello_World
 The ButtonKing library is the improved version of the [OneButton](https://github.com/mathertel/OneButton) that use to add more events to a single pushbutton.
@@ -264,9 +268,113 @@ Before you use this function, you have to add button (using [ButtonKing](#Button
 * **Example:**
 
 ```c
-button.setLongClickStart(startLongPress); //when button1 was long-press for a short period will go to startLongPress function
+button.setLongClickStart(startLongPress); //when button1 was long-press for a long period will go to startLongPress function
 
 void startLongPress() { // startLongPress function
   Serial.println("Button was start the long-press.");
+}
+```
+
+
+## setLongClickStop
+
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setLongClickStop(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was released from long press.
+The setLongClickStop require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setLongClickStop(stopLongPress); //when button1 was released from long-press will go to stopLongPress function
+
+void stopLongPress () { // stopLongPress function
+  Serial.println("Button was release from the long-press.");
+}
+```
+
+
+## setShortDoubleStart
+
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setShortDoubleStart(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was long pressed with a short period after first click. To adjust the time before button called "Double Short Press" by adjust the [debounce time](#setTimeDebounce).
+The ShortDoubleStart require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setShortDoubleStart(ShortDoubleStart); //when button was long-pressed for a short period after first click will go to ShortDoubleStart function
+
+void ShortDoubleStart () { // ShortDoubleStart function
+  Serial.println("Button was start the short-press.");
+}
+```
+
+
+## setLongDoubleStart
+
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setLongDoubleStart(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was long pressed with a long period after first click.To adjust the time before button called "Double Long Press" by adjust the [debounce time](#setTimeDebounce) and [time before getting Short press stage](#setTimeShort).The setLongClickStart will call out as many time as button stay in long pressing status.
+The setLongClickStart require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setLongDoubleStart(setLongDoubleStart); //when button was long-pressed for a long period  after first click will go to setLongDoubleStart function
+
+void setLongDoubleStart() { // setLongDoubleStart function
+  Serial.println("Button was start the double long-press.");
+}
+```
+
+
+## setLongDoubleStop
+
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setLongDoubleStop(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was released from long press.
+The setLongDoubleStop require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setLongDoubleStop(LongDoubleStop); //when button was released from double long-press will go to LongDoubleStop function
+
+void LongDoubleStop() { // LongDoubleStop function
+  Serial.println("Button was release from the double long-press.");
 }
 ```
