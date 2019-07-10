@@ -2,8 +2,7 @@ The ButtonKing library is the improved version of the OneButton that use to add 
 
 * Gallery
 * How to install ButtonKing
-* Introduction to ButtonKing
+* [Introduction to ButtonKing](https://github.com/TanPitch/ButtonKing/wiki/Introduction-to-ButtonKing)
 * [ButtonKing Reference Manual](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual)
 * Supported Arduino Boards
 * FAQ
-
