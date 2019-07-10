@@ -5,4 +5,3 @@ The ButtonKing library is the improved version of the [OneButton](https://github
 * [ButtonKing Reference Manual](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual)
 * [Supported Boards](https://github.com/TanPitch/ButtonKing/wiki/SupportBoard)
 * [Releases and Version Updated](https://github.com/TanPitch/ButtonKing/releases)
-* FAQ
