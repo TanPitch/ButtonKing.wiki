@@ -1,6 +1,6 @@
 ![Logo](https://user-images.githubusercontent.com/47109201/60978866-fa684680-a35b-11e9-9203-cd22866844c6.png)
 
-The ButtonKing library is the improved version of the [OneButton](https://github.com/mathertel/OneButton) that use to add more events to a single pushbutton. It shows how to use an digital input pin with a single pushbutton attached for detecting some of the typical button press events. This enables you to reuse the same button for multiple functions and lowers the hardware invests.
+The ButtonKing library is the improved version of the [OneButton](https://github.com/mathertel/OneButton) that improve the usage of a simple singe button. It takes a single pushbutton to do some of the typical button press events like single clicks, double clicks and long-time pressing. This will make your project less buttons and much more funtion inside it.
 
 * [How to install ButtonKing](https://github.com/TanPitch/ButtonKing/wiki/How-to-install-ButtonKing)
 * [Supported Boards](https://github.com/TanPitch/ButtonKing/wiki/SupportBoard)
