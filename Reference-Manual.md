@@ -1,13 +1,13 @@
 # ButtonKing reference
-* [hello World](#hello_World)
-* [first Call](#first_Call)
+* [hello World](#hello-World)
+* [first Call](#first-Call)
   * [ButtonKing](#ButtonKing)
-* [Setting the ButtonKing](#Setting_the_ButtonKing)
+* [Setting the ButtonKing](#Setting-the-ButtonKing)
   * [setTimeDebounce](#setTimeDebounce)
   * [setTimeShort](#setTimeShort)
   * [setTimeLong](#setTimeLong)
   * [setTimeDouble](#setTimeDouble)
-* [Using the ButtonKing](#Using_the_ButtonKing)
+* [Using the ButtonKing](#Using-the-ButtonKing)
   * [setClick](#setClick)
   * [setDoubleClick](#setDoubleClick)
   * [setShortClickStart](#setShortClickStart)
@@ -46,7 +46,7 @@ void myClickFunction() {
 
 for more example, go to [example](https://github.com/TanPitch/ButtonKing/tree/master/examples) folder.
 
-# first_Call
+# first Call
 
 ## ButtonKing
 
@@ -75,7 +75,7 @@ ButtonKing button1(A1);
 ButtonKing button1(A1, true);
 ButtonKing button1(A1, LOW, true);
 ```
-# Setting_the_ButtonKing
+# Setting the ButtonKing
 
 ## setTimeDebounce
 
@@ -170,7 +170,7 @@ Before you use this function, you have to add button (using [ButtonKing](#Button
 button.setTimeDouble(500);
 ```
 
-# Using_the_ButtonKing
+# Using the ButtonKing
 
 ## setClick
 
