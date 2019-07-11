@@ -65,7 +65,7 @@ break;
 * this stage, ButtonKing will wait for a short period ([see setTimeLong](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setTimeLong)) to give a button action to be a [Long Pressed](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setLongClickStart).
 * after waiting, ButtonKing will read the button input stage again.
   * if button still **pressed**, that means button has been pressed for long time. so ButtonKing will give the button [Long Pressed](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setLongClickStart).
-  * if button released, button was given [Long Press Stoped](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setlongclickstop) and return to [stage 0](#Stage-0).
+  * if button **released**, button was given [Long Press Stoped](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setlongclickstop) and return to [stage 0](#Stage-0).
 * **source code**
 ```c
 case 3:
@@ -114,7 +114,7 @@ break;
 * this stage, ButtonKing will wait for a short period ([see setTimeLong](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setTimeLong)) to give a button action to be a [2nd Long Pressed](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setlongdoublestart).
 * after waiting, ButtonKing will read the button input stage again.
   * if button still **pressed**, that means button has been pressed for long time. so ButtonKing will give the button [2nd Long Pressed](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setlongdoublestart).
-  * if button released, button was given [2nd Long Press Stoped](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setlongdoublestop) and return to [stage 0](#Stage-0).
+  * if button **released**, button was given [2nd Long Press Stoped](https://github.com/TanPitch/ButtonKing/wiki/Reference-Manual#setlongdoublestop) and return to [stage 0](#Stage-0).
 * **source code**
 ```c
 case 7:
