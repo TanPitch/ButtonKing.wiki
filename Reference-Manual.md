@@ -1,22 +1,31 @@
+
 # ButtonKing reference
 * [hello World](#hello-World)
 * [first Call](#first-Call)
   * [ButtonKing](#ButtonKing)
 * [Setting the ButtonKing](#Setting-the-ButtonKing)
   * [setTimeDebounce](#setTimeDebounce)
-  * [setTimeShort](#setTimeShort)
-  * [setTimeLong](#setTimeLong)
-  * [setTimeDouble](#setTimeDouble)
+  * [setTimeCount](#setTimeCount) - for version newer than 1.0.2
+  * [~~setTimeShort~~](#setTimeShort)
+  * [~~setTimeLong~~](#setTimeLong)
+  * [~~setTimeDouble~~](#setTimeDouble)
 * [Using the ButtonKing](#Using-the-ButtonKing)
   * [setClick](#setClick)
   * [setDoubleClick](#setDoubleClick)
-  * [setShortClickStart](#setShortClickStart)
-  * [setLongClickStart](#setLongClickStart)
-  * [setLongClickStop](#setLongClickStop)
-  * [setShortDoubleStart](#setShortDoubleStart)
-  * [setLongDoubleStart](#setLongDoubleStart)
-  * [setLongDoubleStop](#setLongDoubleStop)
+  * [setDoublePress](#setDoublePress) - for version newer than 1.0.2
+  * [setTripleClick](#setTripleClick) - for version newer than 1.0.2
+  * [setTriplePress](#setTriplePress) - for version newer than 1.0.2
+  * [setPress](#setPress) - for version newer than 1.0.2
+  * [setRelease](#setRelease) - for version newer than 1.0.2
+  * [~~setShortClickStart~~](#setShortClickStart)
+  * [~~setLongClickStart~~](#setLongClickStart)
+  * [~~setLongClickStop~~](#setLongClickStop)
+  * [~~setShortDoubleStart~~](#setShortDoubleStart)
+  * [~~setLongDoubleStart~~](#setLongDoubleStart)
+  * [~~setLongDoubleStop~~](#setLongDoubleStop)
+  * [getPressedTimer](#getPressedTimer) - for version newer than 1.0.2
 
+*Strikeout functions were avilable in version older than 1.0.2
 # hello_World
 The ButtonKing library is the improved version of the [OneButton](https://github.com/mathertel/OneButton) that use to add more events to a single pushbutton.
 It shows how to use an digital input pin with a single pushbutton attached
@@ -97,6 +106,31 @@ Before you use this function, you have to add button (using [ButtonKing](#Button
 
 ```
 button.setTimeDebounce(80);
+```
+
+
+## setTimeCount
+*This function can use in version newer than 1.0.2
+
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setTimeCount(int ticks)
+```
+
+* **Description:**
+To adjust the limit time (in milliseconds). The time that have to pass by before program finished counting pressing button.
+Before you use this function, you have to add button
+(using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+  * `ButtonKing` : Pointer to the `ButtonKing` structure (C interface only).
+  * `ticks` : Limiting time in milliseconds.
+
+* **Example:**
+
+```
+button.setTimeCount(500);
 ```
 
 
@@ -208,7 +242,7 @@ void ButtonKing::setDoubleClick(callbackFunction newFunction)
 
 * **Description:**
 call out function when button was double press and no long press. To adjust the time before button called "Double Click" by adjust the [debounce time](#setTimeDebounce) and [time before getting Double press stage](#setTimeDouble).
-The setDoubleClickfunction require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+The setDoubleClick function require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
 Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
 
 * **Arguments:**
@@ -223,6 +257,133 @@ void DoubleClick() { // DoubleClick funciton
 }
 ```
 
+## setDoublePress
+ *This function can use in version newer than 1.0.2
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setDoublePress(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was click and then pressed.
+The setDoublePress require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setDoublePress(DoublePress); //when button1 was click and then pressed will go to DoublePress function
+
+void DoublePress () { // DoublePress function
+  Serial.println("Button was Double Pressed.");
+}
+```
+
+## setTripleClick
+ *This function can use in version newer than 1.0.2
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setTripleClick(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was triple-click.
+The setTripleClick require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setTripleClick(TripleClcik); //when button1 was triple-click will go to TripleClick function
+
+void TripleClick () { // TripleClick function
+  Serial.println("Button was triple-click.");
+}
+```
+
+
+## setTriplePress
+ *This function can use in version newer than 1.0.2
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setTriplePress(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was double click and then pressed.
+The setTriplePress require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setTriplePress(TriplePress); //when button1 was double click and then pressed will go to TriplePress function
+
+void TriplePress () { // TriplePress function
+  Serial.println("Button was Triple Pressed.");
+}
+```
+
+## setPress
+
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setPress(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was start pressing.
+The setPress require new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+This function was the same as [setShortClickStart](##setShortClickStart) or [setLongClickStart](##setLongClickStart) in older version.
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setPress(Press); //when button1 was start pressing will go to Press function
+
+void Press() { // Press function
+  Serial.println("Button was start pressing.");
+}
+```
+
+## setRelease
+
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::setRelease(callbackFunction newFunction)
+```
+
+* **Description:**
+call out function when button was stop pressing.
+The setReleaserequire new custom function to complete task. For more detail, see Example below or [go to Example folder](https://github.com/TanPitch/ButtonKing/tree/master/examples).
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+This function was the same as [setLongClickStop](##setLongClickStop) in older version.
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+button.setRelease(Release); //when button1 was stop pressing will go to Release function
+
+void Release() { // Press function
+  Serial.println("Button was stop pressing.");
+}
+```
 
 ## setShortClickStart
 
@@ -377,4 +538,24 @@ button.setLongDoubleStop(LongDoubleStop); //when button was released from double
 void LongDoubleStop() { // LongDoubleStop function
   Serial.println("Button was release from the double long-press.");
 }
+```
+
+## getPressedTimer
+
+* **C++/Arduino Prototype:**
+
+```
+void ButtonKing::getPressedTimer()
+```
+
+* **Description:**
+call out function when button was released from long press. telling how long does the button was pressed.
+Before you use this function, you have to add button (using [ButtonKing](#ButtonKing) function)
+
+* **Arguments:**
+
+* **Example:**
+
+```c
+Serial.println( button.getPressedTimer() ); //when button was released, this function will tell how long button was pressed
 ```
