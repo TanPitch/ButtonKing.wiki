@@ -13,11 +13,11 @@ These're all events that ButtonKing can detect compare to [OneButton](https://gi
 | long-time pressing | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: |
 | long-time releasing | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | is button pressing | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: |
-| duration from press to release ( will add ) | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark: |
+| duration from press to release | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark: |
 | short-time pressing after single click | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: |
 | long-time pressing after single click | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: |
 | long-time releasing after single click | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: |
-| triple click ( will add ) | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: |
+| triple click | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: |
 | short-time pressing after double click ( will add ) | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: |
 | long-time pressing after double click ( will add ) | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: |
 | long-time releasing after double click ( will add ) | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: |
